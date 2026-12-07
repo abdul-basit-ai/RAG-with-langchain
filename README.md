@@ -1,12 +1,20 @@
+<div align="center">
+
 # Retrieval-Augmented QA for Hugging Face Documentation
 
 **A LangChain notebook that makes the retrieved context visible.**
+
+</div>
 
 > **Problem.** How can a language model answer a question about a documentation library and show which passages it used?
 >
 > **Answer.** Embed the documentation chunks, retrieve candidates with FAISS, and optionally rerank them with ColBERT. A 4-bit Zephyr model receives the selected text and the question. The notebook prints the answer alongside the passages it supplied to the model.
 
+<div align="center">
+
 [Open the notebook and saved outputs](rag_jupyter_with_results.ipynb) · [Read the RAG and BERT notes](RAG%20%26%20BERT.pdf)
+
+</div>
 
 ## From a question to an answer
 
